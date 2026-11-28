@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T18:34:07",
+  "last_updated": "2026-11-28T17:15:15",
   "total": 22,
   "articles": [
     {
@@ -102,17 +102,6 @@
       "source": "proson.gr"
     },
     {
-      "id": "95438",
-      "title": "ΑΣΕΠ 2Κ/2026: Τέλος χρόνου για τις ενστάσεις στις 857 μόνιμες προσλήψεις στα νοσοκομεία",
-      "description": "Σε εξέλιξη βρίσκεται η διαδικασία υποβολής ενστάσεων κατά των προσωρινών αποτελεσμάτων τηςπροκήρυξης 2Κ/2026 του ΑΣΕΠ, η οποία αφορά 857 μόνιμες θέσεις εργασίας για αποφοίτους Λυκείου σε φορείς του υπουργείου Υγείας.",
-      "published_date": "2026-11-22",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95438_asep-2k/2026-telos-hronoy-gia-tis-enstaseis-stis-857-monimes-proslipseis-sta",
-      "source": "proson.gr"
-    },
-    {
       "id": "95401",
       "title": "ΑΣΕΠ 4ΓΒ/2026: Μόνιμοι στο Δημόσιο - Τα απαραίτητα προσόντα",
       "description": "Έφυγε για το Εθνικό Τυπογραφείο την Πέμπτη, 19 Νοεμβρίου 2026η τέταρτη φετινή προκήρυξη του ΑΣΕΠ, η οποία αφοράαποκλειστικά τους συμμετέχοντεςτου δεύτερου πανελλήνιου γραπτού διαγωνισμού.",
@@ -121,6 +110,17 @@
       "deadline_start": null,
       "deadline_end": "2025-05-15",
       "url": "https://www.proson.gr/ergasia/asep/95401_asep-4gb/2026-monimoi-sto-dimosio-ta-aparaitita-prosonta",
+      "source": "proson.gr"
+    },
+    {
+      "id": "95438",
+      "title": "ΑΣΕΠ 2Κ/2026: Τέλος χρόνου για τις ενστάσεις στις 857 μόνιμες προσλήψεις στα νοσοκομεία",
+      "description": "Σε εξέλιξη βρίσκεται η διαδικασία υποβολής ενστάσεων κατά των προσωρινών αποτελεσμάτων τηςπροκήρυξης 2Κ/2026 του ΑΣΕΠ, η οποία αφορά 857 μόνιμες θέσεις εργασίας για αποφοίτους Λυκείου σε φορείς του υπουργείου Υγείας.",
+      "published_date": "2026-11-22",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/95438_asep-2k/2026-telos-hronoy-gia-tis-enstaseis-stis-857-monimes-proslipseis-sta",
       "source": "proson.gr"
     },
     {
