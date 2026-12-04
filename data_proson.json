@@ -1,16 +1,60 @@
 {
-  "last_updated": "2026-12-03T10:49:24",
+  "last_updated": "2026-12-04T17:32:22",
   "total": 22,
   "articles": [
     {
-      "id": "96057",
-      "title": "ΑΣΕΠ: Από σήμερα οι ενστάσεις στην 4Κ/2026 (κατηγορία ΔΕ)",
-      "description": "Ξεκίνησαν σήμερα Πέμπτη, 3 Δεκεμβρίου 2026 και ώρα 8:00 το πρωί οιενστάσειςκατά τωνπροσωρινών αποτελεσμάτων της προκήρυξης 4Κ/2026του ΑΣΕΠ, για μόνιμες προσλήψεις απόφοιτων λυκείου, σε νοσοκομεία της χώρας.",
-      "published_date": null,
-      "published_time": null,
+      "id": "96118",
+      "title": "ΑΣΕΠ: Το πρόγραμμα των νέων αθλητικών και ψυχοτεχνικών δοκιμασιών για τη Δημοτική Αστυνομία",
+      "description": "Το ΑΣΕΠ ενημερώνει πως στο πλαίσιο της διαγωνιστικής διαδικασίας της προκήρυξης 1Κ/2024, καλούνται οι υποψήφιοι/ες των κλάδωνΠΕ, ΤΕ και ΔΕ Δημοτικής Αστυνομίας, που κρίθηκαν κατάλληλοι/ες υγειονομικά, να παρουσιαστούν ενώπιον τωνΑθλητικών και Ψυχοτεχ",
+      "published_date": "2026-12-04",
+      "published_time": "11:26",
       "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96057_asep-apo-simera-oi-enstaseis-stin-4k/2026-katigoria-de",
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/96118_asep-programma-ton-neon-athlitikon-kai-psyhotehnikon-dokimasion-gia-ti-dimotiki",
+      "source": "proson.gr"
+    },
+    {
+      "id": "95790",
+      "title": "ΑΣΕΠ 4ΓΒ/2026: Βγήκε το ΦΕΚ - Πότε ξεκινούν οι αιτήσεις",
+      "description": "Δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως η νέα προκήρυξη του ΑΣΕΠ, η οποία αφοράαποκλειστικά τους συμμετέχοντεςτου δεύτερου πανελλήνιου γραπτού διαγωνισμού.",
+      "published_date": "2026-12-04",
+      "published_time": "10:09",
+      "deadline_start": null,
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/95790_asep-4gb/2026-bgike-fek-pote-xekinoyn-oi-aitiseis",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96068",
+      "title": "Προκηρύξεις ΑΣΕΠ: Πάνω από 6.100 μόνιμες θέσεις στο Δημόσιο («Κ», «ΓΒ» και «Ε»)",
+      "description": "Εννέα προκηρύξεις βρίσκονται σε εξέλιξη ή στο στάδιο της προετοιμασίας από τοΑνώτατο Συμβούλιο Επιλογής Προσωπικού (ΑΣΕΠ), οι οποίες προβλέπουν συνολικά περίπου6.160 θέσεις εργασίας σε φορείς του Δημοσίου.  Οι θέσεις απευθύνονται σε υποψηφίους όλων τ",
+      "published_date": "2026-12-04",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": "2026-12-01",
+      "url": "https://www.proson.gr/ergasia/asep/96068_prokiryxeis-asep-pano-apo-6100-monimes-theseis-sto-dimosio-k-gb-kai-e",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96092",
+      "title": "ΑΣΕΠ: Τι άλλαξε στις προσλήψεις του Δημοσίου το 2025 – Η ετήσια έκθεση στη Βουλή",
+      "description": "ΤηνΕτήσια Έκθεση του ΑΣΕΠγια το 2025 παρέδωσε σήμερα στον Πρόεδρο της Βουλής των Ελλήνων, κ. Νικήτα Κακλαμάνη, οΠρόεδρος του Ανωτάτου Συμβουλίου Επιλογής Προσωπικού (ΑΣΕΠ) κ. Αθανάσιος Παπαϊωάννου, συνοδευόμενος από τον Αντιπρόεδρο κ. Ελευθέριο Μακρυ",
+      "published_date": "2026-12-03",
+      "published_time": "14:33",
+      "deadline_start": null,
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/96092_asep-ti-allaxe-stis-proslipseis-toy-dimosioy-2025-i-etisia-ekthesi-sti-boyli",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96088",
+      "title": "Νομοσχέδιο ΥΠΕΣ: «Πυρά» υποψηφίων για την εντοπιότητα στο ΑΣΕΠ - Καταγγέλλουν υπονόμευση της αξιοκρατίας",
+      "description": "Πλήθος αντιδράσεων έχει προκαλέσει τοάρθρο 74 του νομοσχεδίου του υπουργείου Εσωτερικών, το οποίο προβλέπει τηνεπέκταση του κριτηρίου της εντοπιότητας στις προσλήψεις του Δημοσίου. Η συγκεκριμένη διάταξη έχει συγκεντρώσει μεγάλο αριθμό σχολίων και δι",
+      "published_date": "2026-12-03",
+      "published_time": "13:50",
+      "deadline_start": null,
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/96088_nomoshedio-ypes-pyra-ypopsifion-gia-tin-entopiotita-sto-asep-kataggelloyn",
       "source": "proson.gr"
     },
     {
@@ -20,8 +64,19 @@
       "published_date": "2026-12-03",
       "published_time": "10:07",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/96065_anapliroseis-epilahontes-asep-ta-apotelesmata-ton-athlitikon-dokimasion-stin-6k",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96057",
+      "title": "ΑΣΕΠ: Από σήμερα οι ενστάσεις στην 4Κ/2026 (κατηγορία ΔΕ)",
+      "description": "Ξεκίνησαν σήμερα Πέμπτη, 3 Δεκεμβρίου 2026 και ώρα 8:00 το πρωί οιενστάσειςκατά τωνπροσωρινών αποτελεσμάτων της προκήρυξης 4Κ/2026του ΑΣΕΠ, για μόνιμες προσλήψεις απόφοιτων λυκείου, σε νοσοκομεία της χώρας.",
+      "published_date": "2026-12-03",
+      "published_time": "08:24",
+      "deadline_start": null,
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/96057_asep-apo-simera-oi-enstaseis-stin-4k/2026-katigoria-de",
       "source": "proson.gr"
     },
     {
@@ -31,7 +86,7 @@
       "published_date": "2026-12-03",
       "published_time": "04:30",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/96005_asep-telos-hronoy-gia-115-proslipseis-ston-elga",
       "source": "proson.gr"
     },
@@ -42,7 +97,7 @@
       "published_date": "2026-12-02",
       "published_time": "17:55",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/96047_asep-1k/2024-dimotiki-astynomia-ta-apotelesmata-ton-ygeionomikon-exetaseon-gia",
       "source": "proson.gr"
     },
@@ -53,7 +108,7 @@
       "published_date": "2026-12-02",
       "published_time": "12:51",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/96020_asep-4k/2026-ekdothikan-ta-prosorina-apotelesmata-gia-914-monimoys-sto-esy",
       "source": "proson.gr"
     },
@@ -75,7 +130,7 @@
       "published_date": "2026-12-02",
       "published_time": "08:51",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95996_asep-extra-moria-gia-metaptyhiaka-xenes-glosses-empeiria-kai-entopiotita",
       "source": "proson.gr"
     },
@@ -86,7 +141,7 @@
       "published_date": "2026-12-01",
       "published_time": "20:53",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95993_asep-anoixan-120-proslipseis-ierodidaskalon-stis-moyfteies-tis-thrakis",
       "source": "proson.gr"
     },
@@ -97,7 +152,7 @@
       "published_date": "2026-12-01",
       "published_time": "12:56",
       "deadline_start": null,
-      "deadline_end": "2026-11-30",
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95962_asep-anoigoyn-4400-monimes-theseis-sto-dimosio-pe-te-de-kai-ye",
       "source": "proson.gr"
     },
@@ -108,7 +163,7 @@
       "published_date": "2026-12-01",
       "published_time": "05:30",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95919_asep-erhontai-ta-apotelesmata-gia-9342-monimes-proslipseis-sto-dimosio",
       "source": "proson.gr"
     },
@@ -119,7 +174,7 @@
       "published_date": "2026-12-01",
       "published_time": "04:30",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95901_dimosio-monimes-proslipseis-sto-asep-kai-tin-ypa-4gb/2026",
       "source": "proson.gr"
     },
@@ -130,7 +185,7 @@
       "published_date": "2026-11-30",
       "published_time": "14:54",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95915_nea-prokiryxi-asep-monimes-proslipseis-se-foreis-toy-ypoyrgeioy-anaptyxis",
       "source": "proson.gr"
     },
@@ -141,7 +196,7 @@
       "published_date": "2026-11-30",
       "published_time": "14:33",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95914_asep-1g/2025-erhontai-600-monimes-proslipseis-sto-dimosio",
       "source": "proson.gr"
     },
@@ -152,7 +207,7 @@
       "published_date": "2026-11-30",
       "published_time": "14:23",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95912_apokleistiko-prosongr-aytes-einai-oi-imerominies-aitiseon-stin-4gb/2026-toy-asep",
       "source": "proson.gr"
     },
@@ -163,7 +218,7 @@
       "published_date": "2026-11-30",
       "published_time": "14:16",
       "deadline_start": null,
-      "deadline_end": "2026-12-02",
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95911_asep-feygei-gia-typografeio-i-8k/2026-1138-monimes-proslipseis-amea",
       "source": "proson.gr"
     },
@@ -174,7 +229,7 @@
       "published_date": "2026-11-30",
       "published_time": "12:36",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95900_asep-2pda/2026-diexagogi-graptis-ilektronikis-exetasis-gia-theseis-ston-eosp",
       "source": "proson.gr"
     },
@@ -185,63 +240,8 @@
       "published_date": "2026-11-30",
       "published_time": "11:59",
       "deadline_start": null,
-      "deadline_end": null,
+      "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95896_nea-prokiryxi-asep-anoixan-43-theseis-sto-limeniko-soma",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95891",
-      "title": "ΑΣΕΠ: AI βοηθός απαντά όλο το 24ωρο για προκηρύξεις, αιτήσεις και αποτελέσματα",
-      "description": "ΤοΑΣΕΠανακοινώνει ότι έχει ήδη μεταφερθεί και λειτουργεί με επιτυχία το  κεντρικό πληροφοριακό του σύστημα στο λεγόμενοΚυβερνητικό Νέφος(G-Cloud), σηματοδοτώντας ένα σημαντικό βήμα στον ψηφιακό εκσυγχρονισμό των υποδομών και των υπηρεσιών του.",
-      "published_date": "2026-11-30",
-      "published_time": "11:00",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95891_asep-ai-boithos-apanta-olo-24oro-gia-prokiryxeis-aitiseis-kai-apotelesmata",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95888",
-      "title": "ΑΣΕΠ: Μέχρι τις 14:00 οι ενστάσεις στην 4Κ/2026 (676 θέσεις)",
-      "description": "Λήγουν σήμεραΔευτέρα 30 Νοεμβρίου 2026και ώρα 14:00 το μεσημέρι, οι ενστάσεις κατά τωνπροσωρινών αποτελεσμάτων της προκήρυξης 4Κ/2026του ΑΣΕΠ.",
-      "published_date": "2026-11-30",
-      "published_time": "10:41",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95888_asep-mehri-tis-1400-oi-enstaseis-stin-4k/2026-676-theseis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95827",
-      "title": "ΑΣΕΠ - Προσλήψεις στη Σχολή Αξιωματικών της ΕΛΑΣ: Άνοιξαν οι αιτήσεις",
-      "description": "Πήραν ημερομηνίαοιαιτήσειςστην προκήρυξη που ανακοίνωσε η Σχολή Αξιωματικών της Ελληνικής Αστυνομίαςγια τηνπρόσληψη, με σύμβαση εργασίας ιδιωτικού δικαίου ορισμένου χρόνου,συνολικά 4 ατόμων, για την κάλυψη αναγκών της Σχολής που εδρεύει στονΔήμο Αχαρ",
-      "published_date": "2026-11-27",
-      "published_time": "17:35",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95827_asep-proslipseis-sti-sholi-axiomatikon-tis-elas-anoixan-oi-aitiseis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95777",
-      "title": "ΑΣΕΠ 6Κ/2026: Σήμερα η ηλεκτρονική κλήρωση για 315 μόνιμες θέσεις",
-      "description": "Στην διεξαγωγήηλεκτρονικής ανοικτής κληρωτίδας για τηνπροκήρυξη 6Κ/2026προχωρά σήμερα Παρασκευή, 27 Νοεμβρίου 2026 και ώρα 13:00 το ΑΣΕΠ, ενόψει της έκδοσης των προσωρινών πινάκων κατάταξης, διοριστέων και απορριπτέων.",
-      "published_date": "2026-11-27",
-      "published_time": "08:47",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95777_asep-6k/2026-simera-i-ilektroniki-klirosi-gia-315-monimes-theseis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95696",
-      "title": "ΑΣΕΠ: Έρχονται τρεις προκηρύξεις «Κ» για 5.600 μόνιμες προσλήψεις",
-      "description": "Τρεις προκηρύξεις «Κ» για περίπου5.638 μόνιμες προσλήψεις στο Δημόσιοπρογραμματίζει να εκδώσει τοΑΣΕΠκατά το δίμηνο Δεκεμβρίου 2026-Ιανουαρίου 2027 και θα αφορούν υποψηφίους όλων των βαθμίδων εκπαίδευσης, καθώς και ειδικές θέσεις για άτομα με αναπηρί",
-      "published_date": "2026-11-27",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95696_asep-erhontai-treis-prokiryxeis-k-gia-5600-monimes-proslipseis",
       "source": "proson.gr"
     }
   ]
