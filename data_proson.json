@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-04T17:32:22",
+  "last_updated": "2026-12-05T17:36:46",
   "total": 22,
   "articles": [
+    {
+      "id": "96007",
+      "title": "ΑΣΕΠ: Διορισμός στο Λιμενικό Σώμα - Τι μοριοδοτείται",
+      "description": "Στις 12 Ιανουαρίου ξεκινούν οι αιτήσεις στηνέα προκήρυξη διαγωνισμού έτους 2026που δημοσιεύθηκε Εφημερίδα της Κυβερνήσεως στο τεύχος ΑΣΕΠ, για τηνπλήρωση συνολικά43 θέσεων Αξιωματικών Λιμενικού Σώματος - Ελληνικής Ακτοφυλακήςαπευθείας κατάταξης.",
+      "published_date": "2026-12-05",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": "2026-12-04",
+      "url": "https://www.proson.gr/ergasia/asep/96007_asep-diorismos-sto-limeniko-soma-ti-moriodoteitai",
+      "source": "proson.gr"
+    },
     {
       "id": "96118",
       "title": "ΑΣΕΠ: Το πρόγραμμα των νέων αθλητικών και ψυχοτεχνικών δοκιμασιών για τη Δημοτική Αστυνομία",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": "2026-12-04",
       "url": "https://www.proson.gr/ergasia/asep/95900_asep-2pda/2026-diexagogi-graptis-ilektronikis-exetasis-gia-theseis-ston-eosp",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95896",
-      "title": "Νέα προκήρυξη ΑΣΕΠ: Άνοιξαν 43 θέσεις στο Λιμενικό Σώμα",
-      "description": "Δημοσιεύθηκε σήμερα Δευτέρα, 30 Νοεμβρίου 2026 στην Εφημερίδα της Κυβερνήσεως στο τεύχος ΑΣΕΠ, νέα προκήρυξη διαγωνισμού έτους 2026 για την πλήρωση συνολικά43 θέσεων Αξιωματικών Λιμενικού Σώματος - Ελληνικής Ακτοφυλακήςαπευθείας κατάταξης.",
-      "published_date": "2026-11-30",
-      "published_time": "11:59",
-      "deadline_start": null,
-      "deadline_end": "2026-12-04",
-      "url": "https://www.proson.gr/ergasia/asep/95896_nea-prokiryxi-asep-anoixan-43-theseis-sto-limeniko-soma",
       "source": "proson.gr"
     }
   ]
