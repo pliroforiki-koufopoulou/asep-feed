@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-07T22:16:37",
+  "last_updated": "2026-12-08T21:00:18",
   "total": 22,
   "articles": [
+    {
+      "id": "96297",
+      "title": "ΑΣΕΠ - 43 θέσεις στο Λιμενικό Σώμα: Η κατανομή",
+      "description": "Σε περίπου έναν μήνα και συγκεκριμέναστις 12 Ιανουαρίουξεκινούν οι αιτήσεις στηνέα προκήρυξη διαγωνισμού έτους 2026που δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως στο τεύχοςΑΣΕΠ, για τηνπλήρωση συνολικά43 θέσεων Αξιωματικών Λιμενικού Σώματος - Ελληνι",
+      "published_date": "2026-12-08",
+      "published_time": "17:24",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96297_asep-43-theseis-sto-limeniko-soma-i-katanomi",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96205",
+      "title": "ΑΣΕΠ 4ΓΒ/2026: Μόνιμοι στο Δημόσιο - Από τις 15 Δεκεμβρίου οι αιτήσεις",
+      "description": "Ξεκινούν τηνΤρίτη, 15 Δεκεμβρίου, και ώρα 08:00 οι αιτήσεις στηνπροκήρυξη 4ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση συνολικά35 θέσεων μόνιμου προσωπικούστο ίδιο το Ανώτατο Συμβούλιο Επιλογής Προσωπικού (ΑΣΕΠ), αλλά στην Υπηρεσία Πολιτικής Αεροπορίας ",
+      "published_date": "2026-12-08",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96205_asep-4gb/2026-monimoi-sto-dimosio-apo-tis-15-dekembrioy-oi-aitiseis",
+      "source": "proson.gr"
+    },
     {
       "id": "96218",
       "title": "ΑΣΕΠ 2ΠΔΑ/2026 - Θέσεις στον ΕΟΣΠ: Οδηγίες προς υποψηφίους της γραπτής ηλεκτρονικής εξέτασης",
@@ -108,7 +130,7 @@
       "published_date": "2026-12-04",
       "published_time": "04:30",
       "deadline_start": null,
-      "deadline_end": "2026-12-01",
+      "deadline_end": "2026-12-07",
       "url": "https://www.proson.gr/ergasia/asep/96068_prokiryxeis-asep-pano-apo-6100-monimes-theseis-sto-dimosio-k-gb-kai-e",
       "source": "proson.gr"
     },
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/95993_asep-anoixan-120-proslipseis-ierodidaskalon-stis-moyfteies-tis-thrakis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95962",
-      "title": "ΑΣΕΠ: Ανοίγουν 4.400 μόνιμες θέσεις στο Δημόσιο (ΠΕ, ΤΕ, ΔΕ και ΥΕ)",
-      "description": "Στην έκδοση δύο νέων προκηρύξεων προχωρά, σύμφωνα με πληροφορίες του proson.gr, το επόμενο διάστημα το ΑΣΕΠ, για την πλήρωση περίπου4.400 μόνιμων θέσεων εργασίαςσε φορείς του Δημοσίου.",
-      "published_date": "2026-12-01",
-      "published_time": "12:56",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95962_asep-anoigoyn-4400-monimes-theseis-sto-dimosio-pe-te-de-kai-ye",
-      "source": "proson.gr"
-    },
-    {
-      "id": "95919",
-      "title": "ΑΣΕΠ: Έρχονται τα αποτελέσματα για 9.342 μόνιμες προσλήψεις στο Δημόσιο",
-      "description": "ΤοΑΣΕΠεξακολουθεί να επεξεργάζεταιδιάφορες προκηρύξειςπου αφορούνχιλιάδες μόνιμες θέσεις στο Δημόσιο, ενώ το προσεχές διάστημα αναμένεται να προχωρήσει στηνέκδοση προσωρινών και οριστικών αποτελεσμάτωνκαθώς και στις διαδικασίεςαναπληρώσεωνυποψηφίων.",
-      "published_date": "2026-12-01",
-      "published_time": "05:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/95919_asep-erhontai-ta-apotelesmata-gia-9342-monimes-proslipseis-sto-dimosio",
       "source": "proson.gr"
     }
   ]
