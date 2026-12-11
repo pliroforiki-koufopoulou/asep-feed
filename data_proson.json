@@ -1,16 +1,27 @@
 {
-  "last_updated": "2026-12-09T23:46:44",
+  "last_updated": "2026-12-11T02:10:03",
   "total": 22,
   "articles": [
     {
-      "id": "96259",
-      "title": "ΑΣΕΠ 4ΓΒ/2026: Αυτά είναι τα γενικά προσόντα διορισμού",
-      "description": "Την Τρίτη, 15 Δεκεμβρίου 2026, και ώρα 08:00 ξεκινά η υποβολή των ηλεκτρονικών αιτήσεων στηνπροκήρυξη 4ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση συνολικά35 θέσεων μόνιμου προσωπικούστο ίδιο το Ανώτατο Συμβούλιο Επιλογής Προσωπικού (ΑΣΕΠ), αλλά στην Υπ",
-      "published_date": null,
-      "published_time": null,
+      "id": "96376",
+      "title": "ΑΣΕΠ: Από το πανεπιστήμιο στις προσλήψεις – Πώς προετοιμάζονται οι νέοι υποψήφιοι",
+      "description": "​Με αφετηρία το Πανεπιστήμιο Θεσσαλίας στον Βόλο ξεκίνησε την Παρασκευή 4 Δεκεμβρίου 2026 το πιλοτικό πρόγραμμαΑΣΕΠUniConnect, μια νέα πρωτοβουλία εξωστρέφειας του ΑΣΕΠ για τη διασύνδεση με την πανεπιστημιακή κοινότητα και την εξοικείωση των νέων με ",
+      "published_date": "2026-12-10",
+      "published_time": "10:05",
       "deadline_start": null,
-      "deadline_end": "2025-05-15",
-      "url": "https://www.proson.gr/ergasia/asep/96259_asep-4gb/2026-ayta-einai-ta-genika-prosonta-diorismoy",
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96376_asep-apo-panepistimio-stis-proslipseis-pos-proetoimazontai-oi-neoi-ypopsifioi",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96323",
+      "title": "ΑΣΕΠ 8Κ/2026: Ποια πτυχία διορίζουν σε 1.111 μόνιμες θέσεις (πίνακες)",
+      "description": "Στο Εθνικό Τυπογραφείο απεστάλη χθες Τετάρτη, 9 Δεκεμβρίου 2026 ημεγάλη προκήρυξη 8Κ/2026 του ΑΣΕΠ, που απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%, με τοΦΕΚ της προκήρυξηςνα αναμένεται να δημοσιευθεί στην Εφημερίδα της Κυβε",
+      "published_date": "2026-12-10",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96323_asep-8k/2026-poia-ptyhia-diorizoyn-se-1111-monimes-theseis-pinakes",
       "source": "proson.gr"
     },
     {
@@ -55,6 +66,17 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96312_asep-sto-typografeio-i-8k/2026-1111-monimes-proslipseis-amea",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96259",
+      "title": "ΑΣΕΠ 4ΓΒ/2026: Αυτά είναι τα γενικά προσόντα διορισμού",
+      "description": "Την Τρίτη, 15 Δεκεμβρίου 2026, και ώρα 08:00 ξεκινά η υποβολή των ηλεκτρονικών αιτήσεων στηνπροκήρυξη 4ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση συνολικά35 θέσεων μόνιμου προσωπικούστο ίδιο το Ανώτατο Συμβούλιο Επιλογής Προσωπικού (ΑΣΕΠ), αλλά στην Υπ",
+      "published_date": "2026-12-09",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": "2025-05-15",
+      "url": "https://www.proson.gr/ergasia/asep/96259_asep-4gb/2026-ayta-einai-ta-genika-prosonta-diorismoy",
       "source": "proson.gr"
     },
     {
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96065_anapliroseis-epilahontes-asep-ta-apotelesmata-ton-athlitikon-dokimasion-stin-6k",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96057",
-      "title": "ΑΣΕΠ: Από σήμερα οι ενστάσεις στην 4Κ/2026 (κατηγορία ΔΕ)",
-      "description": "Ξεκίνησαν σήμερα Πέμπτη, 3 Δεκεμβρίου 2026 και ώρα 8:00 το πρωί οιενστάσειςκατά τωνπροσωρινών αποτελεσμάτων της προκήρυξης 4Κ/2026του ΑΣΕΠ, για μόνιμες προσλήψεις απόφοιτων λυκείου, σε νοσοκομεία της χώρας.",
-      "published_date": "2026-12-03",
-      "published_time": "08:24",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96057_asep-apo-simera-oi-enstaseis-stin-4k/2026-katigoria-de",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96005",
-      "title": "ΑΣΕΠ: Τέλος χρόνου για 115 προσλήψεις στον ΕΛΓΑ",
-      "description": "Λήγουν σήμερα Πέμπτη, 3 Δεκεμβρίου 2026οι αιτήσεις στην προκήρυξη που δημοσίευσε ο ΟργανισμόΕλληνικών Γεωργικών Ασφαλίσεων(ΕΛΓΑ)σχετικά με την πρόσληψη, με σύμβαση εργασίας ιδιωτικού δικαίου ορισμένου χρόνου,συνολικά 115 ατόμωνγια την κάλυψη αναγκών ",
-      "published_date": "2026-12-03",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96005_asep-telos-hronoy-gia-115-proslipseis-ston-elga",
       "source": "proson.gr"
     }
   ]
