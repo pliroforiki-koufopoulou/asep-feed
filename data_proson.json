@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-11T02:10:03",
+  "last_updated": "2026-12-12T01:59:37",
   "total": 22,
   "articles": [
+    {
+      "id": "96377",
+      "title": "ΑΣΕΠ: Μόνιμες προσλήψεις σε ΚΕΠ μέσω της 8Κ/2026",
+      "description": "Εν αναμονή βρισκόμαστε για την έκδοση του ΦΕΚ της προκήρυξης8Κ/2026 του ΑΣΕΠ, η οποίααπεστάλη στο Εθνικό Τυπογραφείο για δημοσίευσητην Τετάρτη, 9 Δεκεμβρίου 2026.",
+      "published_date": "2026-12-11",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96377_asep-monimes-proslipseis-se-kep-meso-tis-8k/2026",
+      "source": "proson.gr"
+    },
     {
       "id": "96376",
       "title": "ΑΣΕΠ: Από το πανεπιστήμιο στις προσλήψεις – Πώς προετοιμάζονται οι νέοι υποψήφιοι",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96088_nomoshedio-ypes-pyra-ypopsifion-gia-tin-entopiotita-sto-asep-kataggelloyn",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96065",
-      "title": "Αναπληρώσεις-επιλαχόντες ΑΣΕΠ: Τα αποτελέσματα των αθλητικών δοκιμασιών στην 6Κ/2018",
-      "description": "Στο πλαίσιο της διαγωνιστικής διαδικασίας τηςπροκήρυξης 6Κ/2018 του ΑΣΕΠκαι προκειμένου να καλυφθούν με αναπλήρωση ή και από επιλαχόντες θέσεις των κλάδων ΔΕ Προσωπικού Εξωτερικής Φρούρησης και ΔΕ Φύλαξης, ανακοινώνεται ότι μετά την ολοκλήρωση των αθ",
-      "published_date": "2026-12-03",
-      "published_time": "10:07",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96065_anapliroseis-epilahontes-asep-ta-apotelesmata-ton-athlitikon-dokimasion-stin-6k",
       "source": "proson.gr"
     }
   ]
