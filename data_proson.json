@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-12T01:59:37",
+  "last_updated": "2026-12-13T00:43:33",
   "total": 22,
   "articles": [
+    {
+      "id": "96379",
+      "title": "ΑΣΕΠ: Μόνιμες θέσεις στο Λιμενικό - Όλες οι προκαταρκτικές εξετάσεις",
+      "description": "Ξεκινούν στις 12 Ιανουαρίου οι αιτήσεις στηνέα προκήρυξη διαγωνισμού έτους 2026που δημοσιεύθηκε Εφημερίδα της Κυβερνήσεως στο τεύχος ΑΣΕΠ, για τηνπλήρωση συνολικά43 θέσεων Αξιωματικών Λιμενικού Σώματος - Ελληνικής Ακτοφυλακήςαπευθείας κατάταξης.",
+      "published_date": "2026-12-12",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96379_asep-monimes-theseis-sto-limeniko-oles-oi-prokatarktikes-exetaseis",
+      "source": "proson.gr"
+    },
     {
       "id": "96377",
       "title": "ΑΣΕΠ: Μόνιμες προσλήψεις σε ΚΕΠ μέσω της 8Κ/2026",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96092_asep-ti-allaxe-stis-proslipseis-toy-dimosioy-2025-i-etisia-ekthesi-sti-boyli",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96088",
-      "title": "Νομοσχέδιο ΥΠΕΣ: «Πυρά» υποψηφίων για την εντοπιότητα στο ΑΣΕΠ - Καταγγέλλουν υπονόμευση της αξιοκρατίας",
-      "description": "Πλήθος αντιδράσεων έχει προκαλέσει τοάρθρο 74 του νομοσχεδίου του υπουργείου Εσωτερικών, το οποίο προβλέπει τηνεπέκταση του κριτηρίου της εντοπιότητας στις προσλήψεις του Δημοσίου. Η συγκεκριμένη διάταξη έχει συγκεντρώσει μεγάλο αριθμό σχολίων και δι",
-      "published_date": "2026-12-03",
-      "published_time": "13:50",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96088_nomoshedio-ypes-pyra-ypopsifion-gia-tin-entopiotita-sto-asep-kataggelloyn",
       "source": "proson.gr"
     }
   ]
