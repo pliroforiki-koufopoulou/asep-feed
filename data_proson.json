@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-13T00:43:33",
+  "last_updated": "2026-12-14T00:18:36",
   "total": 22,
   "articles": [
+    {
+      "id": "96493",
+      "title": "Γραπτός διαγωνισμός ΑΣΕΠ 1Γ/2025: Σφοδρές αντιδράσεις για την επέκταση της εντοπιότητας",
+      "description": "Την έντονη αντίθεσή της στησχεδιαζόμενη επέκταση του συστήματος εντοπιότητας σε όλους τους δήμουςτης χώρας εκφράζει η Ένωση του2ου Πανελλήνιου Γραπτού Διαγωνισμού ΑΣΕΠ 1Γ/2025,ζητώντας τηνάμεση απόσυρση του άρθρου 74 του υπό διαβούλευση νομοσχεδίου.",
+      "published_date": "2026-12-13",
+      "published_time": "13:22",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96493_graptos-diagonismos-asep-1g/2025-sfodres-antidraseis-gia-tin-epektasi-tis",
+      "source": "proson.gr"
+    },
     {
       "id": "96379",
       "title": "ΑΣΕΠ: Μόνιμες θέσεις στο Λιμενικό - Όλες οι προκαταρκτικές εξετάσεις",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96068_prokiryxeis-asep-pano-apo-6100-monimes-theseis-sto-dimosio-k-gb-kai-e",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96092",
-      "title": "ΑΣΕΠ: Τι άλλαξε στις προσλήψεις του Δημοσίου το 2025 – Η ετήσια έκθεση στη Βουλή",
-      "description": "ΤηνΕτήσια Έκθεση του ΑΣΕΠγια το 2025 παρέδωσε σήμερα στον Πρόεδρο της Βουλής των Ελλήνων, κ. Νικήτα Κακλαμάνη, οΠρόεδρος του Ανωτάτου Συμβουλίου Επιλογής Προσωπικού (ΑΣΕΠ) κ. Αθανάσιος Παπαϊωάννου, συνοδευόμενος από τον Αντιπρόεδρο κ. Ελευθέριο Μακρυ",
-      "published_date": "2026-12-03",
-      "published_time": "14:33",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96092_asep-ti-allaxe-stis-proslipseis-toy-dimosioy-2025-i-etisia-ekthesi-sti-boyli",
       "source": "proson.gr"
     }
   ]
