@@ -1,13 +1,24 @@
 {
-  "last_updated": "2026-12-17T15:29:14",
+  "last_updated": "2026-12-18T15:29:30",
   "total": 22,
   "articles": [
+    {
+      "id": "96741",
+      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στον Δήμο Αθηναίων – Οι ειδικότητες",
+      "description": "Μόνιμες θέσεις εργασίας στον Δήμο Αθηναίων περιλαμβάνει ηπροκήρυξη ΑΣΕΠ 8Κ/2026, η οποία προβλέπει συνολικά1.111 προσλήψειςσε φορείς του Δημοσίου. Οι θέσεις απευθύνονται αποκλειστικά σε υποψηφίους με ποσοστό αναπηρίας τουλάχιστον 50%.",
+      "published_date": "2026-12-18",
+      "published_time": "10:21",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96741_asep-8k/2026-monimes-proslipseis-ston-dimo-athinaion-oi-eidikotites",
+      "source": "proson.gr"
+    },
     {
       "id": "96712",
       "title": "ΣΤΑΣΥ: Άνοιξαν 80 θέσεις εργασίας σε μετρό, ΗΣΑΠ και τραμ",
       "description": "Η Σταθερές Συγκοινωνίες Μον. Α.Ε (ΣΤΑ.ΣΥ. Α.Ε.), εταιρεία που διαχειρίζεται τα μέσα σταθερής τροχιάς στην Αττική (μετρό, ΗΣΑΠ και τραμ), δημοσίευσε δύο νέες προκηρύξεις για την πρόσληψη συνολικά80 ατόμων, προκειμένου να καλύψει πρόσκαιρες και παροδικ",
-      "published_date": null,
-      "published_time": null,
+      "published_date": "2026-12-17",
+      "published_time": "12:57",
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96712_stasy-anoixan-80-theseis-ergasias-se-metro-isap-kai-tram",
@@ -163,7 +174,7 @@
       "published_date": "2026-12-12",
       "published_time": "04:30",
       "deadline_start": null,
-      "deadline_end": "2026-12-12",
+      "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96379_asep-monimes-theseis-sto-limeniko-oles-oi-prokatarktikes-exetaseis",
       "source": "proson.gr"
     },
@@ -185,7 +196,7 @@
       "published_date": "2026-12-10",
       "published_time": "10:05",
       "deadline_start": null,
-      "deadline_end": "2026-12-10",
+      "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96376_asep-apo-panepistimio-stis-proslipseis-pos-proetoimazontai-oi-neoi-ypopsifioi",
       "source": "proson.gr"
     },
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96331_graptos-asep-1gep/2026-anartithikan-oi-prosorinoi-pinakes",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96312",
-      "title": "ΑΣΕΠ: Στο Τυπογραφείο η 8Κ/2026 - 1.111 μόνιμες προσλήψεις ΑμεΑ",
-      "description": "Έφυγε για το Εθνικό Τυπογραφείο σήμερα Τετάρτη, 9 Δεκεμβρίου 2026 ημεγάλη προκήρυξη 8Κ/2026 του ΑΣΕΠ, που απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%.",
-      "published_date": "2026-12-09",
-      "published_time": "08:54",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96312_asep-sto-typografeio-i-8k/2026-1111-monimes-proslipseis-amea",
       "source": "proson.gr"
     }
   ]
