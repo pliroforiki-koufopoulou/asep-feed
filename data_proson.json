@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-18T15:29:30",
+  "last_updated": "2026-12-19T14:48:35",
   "total": 22,
   "articles": [
+    {
+      "id": "96695",
+      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στο Υπουργείο Πολιτισμού",
+      "description": "Μόνιμες προσλήψεις απόφοιτων ΑΕΙ, ΤΕΙ και λυκείου στοΥπουργείο Πολιτισμούπροβλέπει, μεταξύ άλλων, ηπροκήρυξη 8Κ/2026 του ΑΣΕΠπου δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως (Δείτε αναλυτικά τους 97 φορείς εδώ).",
+      "published_date": "2026-12-19",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96695_asep-8k/2026-monimes-proslipseis-sto-ypoyrgeio-politismoy",
+      "source": "proson.gr"
+    },
     {
       "id": "96741",
       "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στον Δήμο Αθηναίων – Οι ειδικότητες",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96332_epiklisi-asep-5k/2023-deyteri-eykairia-gia-diorismo-sto-esy",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96331",
-      "title": "Γραπτός ΑΣΕΠ 1ΓΕΠ/2026: Αναρτήθηκαν οι προσωρινοί πίνακες",
-      "description": "ΤοΑΣΕΠγνωστοποίησε ότι,στο πλαίσιο της πρόσκλησης 1ΓΕΠ/2026για την κάλυψη της θέσης τουΓενικού Επόπτη Νομιμότηταςκαιεπτά θέσεωνΕποπτών Νομιμότητας της Υπηρεσίας Γενικής Εποπτείας Νομιμότητας ΟΤΑ, κατ’ εφαρμογή των διατάξεων του άρθρου 679 του ν. 5314",
-      "published_date": "2026-12-09",
-      "published_time": "13:02",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96331_graptos-asep-1gep/2026-anartithikan-oi-prosorinoi-pinakes",
       "source": "proson.gr"
     }
   ]
