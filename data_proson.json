@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-20T14:57:24",
+  "last_updated": "2026-12-21T18:22:08",
   "total": 22,
   "articles": [
+    {
+      "id": "96846",
+      "title": "Επιλαχόντες ΑΣΕΠ 8Κ/2024: Βγήκαν τα προσωρινά αποτελέσματα για 879 μόνιμες θέσεις",
+      "description": "Το ΑΣΕΠ δημοσίευσε σήμερα τουςπροσωρινούς πίνακεςκατάταξης, διοριστέων και απορριπτέων απόεπιλαχόντες της προκήρυξης 8Κ/2024, για την πλήρωση με σειρά προτεραιότητας,879 θέσεων μόνιμου προσωπικούκαι προσωπικού με σχέση εργασίας Ιδιωτικού Δικαίου Αορί",
+      "published_date": null,
+      "published_time": null,
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96846_epilahontes-asep-8k/2024-bgikan-ta-prosorina-apotelesmata-gia-879-monimes",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96821",
+      "title": "ΑΣΕΠ: Οι 16 εξαιρέσεις από το «πάγωμα» προσλήψεων λόγω εκλογών",
+      "description": "Οι προκηρύξεις του ΑΣΕΠ, οι γραπτοί διαγωνισμοί, η έκδοση προσωρινών και οριστικών αποτελεσμάτων, αλλά και συγκεκριμένες προσλήψεις στο Δημόσιο μπορούν να συνεχίζονται κανονικά κατά τηνπροεκλογική περίοδο, παρά τον γενικό κανόνα αναστολής των προσλήψ",
+      "published_date": "2026-12-21",
+      "published_time": "10:39",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96821_asep-oi-16-exaireseis-apo-pagoma-proslipseon-logo-eklogon",
+      "source": "proson.gr"
+    },
     {
       "id": "96695",
       "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στο Υπουργείο Πολιτισμού",
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96323_asep-8k/2026-poia-ptyhia-diorizoyn-se-1111-monimes-theseis-pinakes",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96337",
-      "title": "ΑΣΕΠ: Μόλις οι 13 αιτήσεις στην 1Ε/2026 - Τα στατιστικά",
-      "description": "Το ΑΣΕΠ ανακοίνωσε τα στατιστικά στοιχεία τηςπροκήρυξης1Ε/2026, για την κάλυψη των10 θέσεων Ελεγκτών Ιατρών. Σύμφωνα με τα στοιχεία της Ανεξάρτητης Αρχής,, υποβλήθηκαν συνολικάμόλις 13 αιτήσεις.",
-      "published_date": "2026-12-09",
-      "published_time": "14:04",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96337_asep-molis-oi-13-aitiseis-stin-1e/2026-ta-statistika",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96332",
-      "title": "Επίκληση ΑΣΕΠ 5Κ/2023: Δεύτερη ευκαιρία για διορισμό στο ΕΣΥ",
-      "description": "Σε νέα διαδικασίααναπληρώσεωνκαι αξιοποίησηςεπιλαχόντων προχωρά το ΑΣΕΠ στοπλαίσιο τηςπροκήρυξης 5Κ/2023, καλώντας συγκεκριμένους υποψηφίους Δευτεροβάθμιας Εκπαίδευσης να υποβάλουν ηλεκτρονικά τα απαραίτητα δικαιολογητικά.",
-      "published_date": "2026-12-09",
-      "published_time": "13:09",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96332_epiklisi-asep-5k/2023-deyteri-eykairia-gia-diorismo-sto-esy",
       "source": "proson.gr"
     }
   ]
