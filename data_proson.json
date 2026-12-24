@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-23T16:06:24",
+  "last_updated": "2026-12-24T15:59:49",
   "total": 22,
   "articles": [
     {
-      "id": "96933",
-      "title": "ΑΣΕΠ: «Επιστρέφουν» στους επιτυχόντες οι κενές της 2Γ/2022",
-      "description": "Νέα πρόβλεψη για την αξιοποίηση τωνεπιτυχόντων του πρώτου πανελλήνιου γραπτού διαγωνισμού ΑΣΕΠ(2Γ/2022) περιλαμβάνεται στο άρθρο 90 του ψηφισθέντοςνομοσχεδίου του υπουργείου Εσωτερικών, με τίτλο «Συμπληρωματικές ρυθμίσεις στον Κώδικα Τοπικής Αυτοδιοί",
-      "published_date": null,
-      "published_time": null,
+      "id": "96938",
+      "title": "ΑΣΕΠ: Μόνιμες προσλήψεις στο Υπουργείο Εσωτερικών μέσω της 8Κ/2026",
+      "description": "Θέμα χρόνου είναι η έναρξη των ηλεκτρονικών αιτήσεων συμμετοχής στηνπροκήρυξη 8Κ/2026 του ΑΣΕΠ, η οποία απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%.",
+      "published_date": "2026-12-24",
+      "published_time": "04:30",
       "deadline_start": null,
       "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96933_asep-epistrefoyn-stoys-epityhontes-oi-kenes-tis-2g/2022",
+      "url": "https://www.proson.gr/ergasia/asep/96938_asep-monimes-proslipseis-sto-ypoyrgeio-esoterikon-meso-tis-8k/2026",
       "source": "proson.gr"
     },
     {
@@ -55,6 +55,17 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96943_asep-kali-hronia-me-3800-monimes-proslipseis-apofoiton-lykeioy-sto-dimosio",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96933",
+      "title": "ΑΣΕΠ: «Επιστρέφουν» στους επιτυχόντες οι κενές της 2Γ/2022",
+      "description": "Νέα πρόβλεψη για την αξιοποίηση τωνεπιτυχόντων του πρώτου πανελλήνιου γραπτού διαγωνισμού ΑΣΕΠ(2Γ/2022) περιλαμβάνεται στο άρθρο 90 του ψηφισθέντοςνομοσχεδίου του υπουργείου Εσωτερικών, με τίτλο «Συμπληρωματικές ρυθμίσεις στον Κώδικα Τοπικής Αυτοδιοί",
+      "published_date": "2026-12-23",
+      "published_time": "10:37",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96933_asep-epistrefoyn-stoys-epityhontes-oi-kenes-tis-2g/2022",
       "source": "proson.gr"
     },
     {
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96572_asep-8k/2026-monimes-proslipseis-se-dimoys-olis-tis-elladas",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96462",
-      "title": "ΑΣΕΠ 8Κ/2026: Βγήκε το ΦΕΚ - 1.111 προσλήψεις ΑμεΑ στο Δημόσιο",
-      "description": "Δημοσιεύθηκε σήμερα, Τρίτη, στην Εφημερίδα της Κυβερνήσεως ημεγάληπροκήρυξη 8Κ/2026 του ΑΣΕΠ,που απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%.",
-      "published_date": "2026-12-15",
-      "published_time": "20:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96462_asep-8k/2026-bgike-fek-1111-proslipseis-amea-sto-dimosio",
       "source": "proson.gr"
     }
   ]
