@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-26T15:24:40",
+  "last_updated": "2026-12-27T15:47:13",
   "total": 22,
   "articles": [
+    {
+      "id": "96939",
+      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στα γραφεία της Ελληνικής Αστυνομίας",
+      "description": "Μόνιμες προσλήψεις στηνΕλληνική Αστυνομία(ΕΛΑΣ) προβλέπει, μεταξύ άλλων, ηπροκήρυξη 8Κ/2026 του ΑΣΕΠ, η οποία απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%.",
+      "published_date": "2026-12-27",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96939_asep-8k/2026-monimes-proslipseis-sta-grafeia-tis-ellinikis-astynomias",
+      "source": "proson.gr"
+    },
     {
       "id": "96938",
       "title": "ΑΣΕΠ: Μόνιμες προσλήψεις στο Υπουργείο Εσωτερικών μέσω της 8Κ/2026",
@@ -231,17 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96638_megali-allagi-sto-asep-oi-ekloges-den-pagonoyn-pleon-tis-prokiryxeis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96572",
-      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις σε Δήμους όλης της Ελλάδας",
-      "description": "Μόνιμες προσλήψεις σεΔήμους όλης της Ελλάδαςπροβλέπει, μεταξύ άλλων, ηπροκήρυξη 8Κ/2026 του ΑΣΕΠ, της οποίας το ΦΕΚ βγήκε χθες το βράδυ.",
-      "published_date": "2026-12-16",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96572_asep-8k/2026-monimes-proslipseis-se-dimoys-olis-tis-elladas",
       "source": "proson.gr"
     }
   ]
