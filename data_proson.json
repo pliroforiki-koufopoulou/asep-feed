@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-28T19:34:51",
+  "last_updated": "2026-12-29T16:52:36",
   "total": 22,
   "articles": [
+    {
+      "id": "97139",
+      "title": "ΑΣΕΠ 2ΓΒ/2026 - 4.747 μόνιμες προσλήψεις: Αντίστροφη μέτρηση για τα οριστικά αποτελέσματα",
+      "description": "Ταοριστικά αποτελέσματατης προκήρυξης 2ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση 4.747 θέσεων μόνιμου προσωπικούκαι προσωπικού ιδιωτικού δικαίου αορίστου χρόνου κατηγορίαςΠανεπιστημιακής Εκπαίδευσης, αναμένεται να δημοσιευθούνέως τα τέλη Ιανουαρίου 20",
+      "published_date": "2026-12-29",
+      "published_time": "12:47",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97139_asep-2gb/2026-4747-monimes-proslipseis-antistrofi-metrisi-gia-ta-oristika",
+      "source": "proson.gr"
+    },
+    {
+      "id": "97134",
+      "title": "ΑΣΕΠ 8Κ/2026: Από αύριο οι αιτήσεις για 1.111 μόνιμες προσλήψεις ΑμεΑ",
+      "description": "Ξεκινούν αύριοΤετάρτη, 30 Δεκεμβρίου 2026και ώρα 08:00 οι αιτήσεις στηνπροκήρυξη 8Κ/2026 του ΑΣΕΠπου δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως.",
+      "published_date": "2026-12-29",
+      "published_time": "11:02",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97134_asep-8k/2026-apo-ayrio-oi-aitiseis-gia-1111-monimes-proslipseis-amea",
+      "source": "proson.gr"
+    },
     {
       "id": "96939",
       "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στα γραφεία της Ελληνικής Αστυνομίας",
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96700_asep-9244-monimes-proslipseis-sto-dimosio-pano-apo-287000-aitiseis",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96625",
-      "title": "ΑΣΕΠ 8Κ/2026: 1.111 μόνιμες προσλήψεις σε 97 δημόσιους φορείς (λίστα)",
-      "description": "Ξεκινά στο τέλος του Δεκεμβρίου η υποβολή των ηλεκτρονικών αιτήσεων συμμετοχής στηνπροκήρυξη 8Κ/2026 του ΑΣΕΠ, η οποία απευθύνεται αποκλειστικά σεάτομα με ποσοστό αναπηρίας τουλάχιστον 50%.",
-      "published_date": "2026-12-17",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96625_asep-8k/2026-1111-monimes-proslipseis-se-97-dimosioys-foreis-lista",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96638",
-      "title": "Μεγάλη αλλαγή στο ΑΣΕΠ: Οι εκλογές δεν «παγώνουν» πλέον τις προκηρύξεις",
-      "description": "Τη δυνατότητασυνέχισης των διαδικασιών του ΑΣΕΠ κατά την προεκλογική περίοδοπροβλέπει το άρθρο 104 του νόμου 5331/2026, το οποίο δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως. Με τη νέα διάταξη προστίθεται το άρθρο 62Α στον νόμο 4765/2021 και καθορίζετ",
-      "published_date": "2026-12-16",
-      "published_time": "12:24",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96638_megali-allagi-sto-asep-oi-ekloges-den-pagonoyn-pleon-tis-prokiryxeis",
       "source": "proson.gr"
     }
   ]
