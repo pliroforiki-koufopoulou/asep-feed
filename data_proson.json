@@ -1,16 +1,38 @@
 {
-  "last_updated": "2026-12-29T16:52:36",
+  "last_updated": "2026-12-30T16:41:01",
   "total": 22,
   "articles": [
     {
       "id": "97139",
       "title": "ΑΣΕΠ 2ΓΒ/2026 - 4.747 μόνιμες προσλήψεις: Αντίστροφη μέτρηση για τα οριστικά αποτελέσματα",
       "description": "Ταοριστικά αποτελέσματατης προκήρυξης 2ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση 4.747 θέσεων μόνιμου προσωπικούκαι προσωπικού ιδιωτικού δικαίου αορίστου χρόνου κατηγορίαςΠανεπιστημιακής Εκπαίδευσης, αναμένεται να δημοσιευθούνέως τα τέλη Ιανουαρίου 20",
-      "published_date": "2026-12-29",
-      "published_time": "12:47",
+      "published_date": null,
+      "published_time": null,
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/97139_asep-2gb/2026-4747-monimes-proslipseis-antistrofi-metrisi-gia-ta-oristika",
+      "source": "proson.gr"
+    },
+    {
+      "id": "97153",
+      "title": "ΑΣΕΠ 2Ε/2026: Βγήκε το ΦΕΚ για θέσεις στην ΕΑΔΗΣΥ με πενταετή θητεία",
+      "description": "Δημοσιεύθηκε στο Εθνικό Τυπογραφείο η προκήρυξη του ΑΣΕΠ 2Ε/2026, η οποία αφορά στην επιλογή συνολικά12 μελώνστην Ενιαία Αρχή Δημοσίων Συμβάσεων (ΕΑΔΗΣΥ) με πενταετή θητεία.",
+      "published_date": "2026-12-30",
+      "published_time": "10:50",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97153_asep-2e/2026-bgike-fek-gia-theseis-stin-eadisy-me-pentaeti-thiteia",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96827",
+      "title": "ΑΣΕΠ 8Κ/2026: 1.111 μόνιμες προσλήψεις ΑμεΑ - Από σήμερα οι αιτήσεις",
+      "description": "Ξεκινούν σήμεραΤετάρτη, 30 Δεκεμβρίου 2026και ώρα 08:00 οι αιτήσεις στηνπροκήρυξη 8Κ/2026 του ΑΣΕΠπου δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως (Δείτε αναλυτικά τους 97 φορείς εδώ).",
+      "published_date": "2026-12-30",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/96827_asep-8k/2026-1111-monimes-proslipseis-amea-apo-simera-oi-aitiseis",
       "source": "proson.gr"
     },
     {
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96712_stasy-anoixan-80-theseis-ergasias-se-metro-isap-kai-tram",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96708",
-      "title": "ΑΣΕΠ 4Κ/2026: Νέα οριστικά αποτελέσματα για μόνιμους στο ΕΣΥ",
-      "description": "Το ΑΣΕΠ δημοσίευσε σήμερα ταοριστικά αποτελέσματα της προκήρυξης 4Κ/2026, για την πλήρωση με σειρά προτεραιότητας, μεταξύ άλλων64 θέσεων μόνιμουπροσωπικού Πανεπιστημιακής Εκπαίδευσης σε Φορείς του Υπουργείου Υγείας.",
-      "published_date": "2026-12-17",
-      "published_time": "12:16",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96708_asep-4k/2026-nea-oristika-apotelesmata-gia-monimoys-sto-esy",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96700",
-      "title": "ΑΣΕΠ: 9.244 μόνιμες προσλήψεις στο Δημόσιο - Πάνω από 287.000 αιτήσεις",
-      "description": "Μεγάλος αριθμός υποψηφίων διεκδίκησε θέσεις εργασίας στο Δημόσιομέσω των διαδικασιών του ΑΣΕΠ, καθώς για συνολικά9.244 θέσεις τακτικού προσωπικούκατατέθηκαν287.112 ηλεκτρονικές αιτήσεις.",
-      "published_date": "2026-12-17",
-      "published_time": "11:10",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96700_asep-9244-monimes-proslipseis-sto-dimosio-pano-apo-287000-aitiseis",
       "source": "proson.gr"
     }
   ]
