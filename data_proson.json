@@ -1,16 +1,27 @@
 {
-  "last_updated": "2026-12-30T16:41:01",
+  "last_updated": "2026-12-31T16:53:04",
   "total": 22,
   "articles": [
     {
-      "id": "97139",
-      "title": "ΑΣΕΠ 2ΓΒ/2026 - 4.747 μόνιμες προσλήψεις: Αντίστροφη μέτρηση για τα οριστικά αποτελέσματα",
-      "description": "Ταοριστικά αποτελέσματατης προκήρυξης 2ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση 4.747 θέσεων μόνιμου προσωπικούκαι προσωπικού ιδιωτικού δικαίου αορίστου χρόνου κατηγορίαςΠανεπιστημιακής Εκπαίδευσης, αναμένεται να δημοσιευθούνέως τα τέλη Ιανουαρίου 20",
-      "published_date": null,
-      "published_time": null,
+      "id": "97178",
+      "title": "ΑΣΕΠ: Προ των πυλών 4.430 μόνιμες προσλήψεις στο Δημόσιο και με απολυτήριο γυμνασίου",
+      "description": "ΤοΑΣΕΠαναμένεται να προχωρήσει το προσεχές διάστημα στην έκδοσηδύο νέων προκηρύξεων, σύμφωνα με πληροφορίες του proson.gr, για την κάλυψη περίπου4.430 μόνιμων θέσεων εργασίαςσε υπηρεσίες και φορείς τουΔημοσίου.",
+      "published_date": "2026-12-31",
+      "published_time": "10:39",
       "deadline_start": null,
       "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/97139_asep-2gb/2026-4747-monimes-proslipseis-antistrofi-metrisi-gia-ta-oristika",
+      "url": "https://www.proson.gr/ergasia/asep/97178_asep-pro-ton-pylon-4430-monimes-proslipseis-sto-dimosio-kai-me-apolytirio",
+      "source": "proson.gr"
+    },
+    {
+      "id": "97177",
+      "title": "ΑΣΕΠ 1Γ/2025: Έρχονται δύο νέες προκηρύξεις για 688 μόνιμες προσλήψεις στο Δημόσιο",
+      "description": "Τοεπόμενο διάστημααναμένεται ναδημοσιευθούν δύο νέες προκηρύξεις, οι οποίες θα αφορούν αποκλειστικά όσους έλαβαν μέροςστονδεύτερο πανελλήνιο γραπτό διαγωνισμό του ΑΣΕΠ, που πραγματοποιήθηκε το καλοκαίρι του 2025.",
+      "published_date": "2026-12-31",
+      "published_time": "10:06",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97177_asep-1g/2025-erhontai-dyo-nees-prokiryxeis-gia-688-monimes-proslipseis-sto",
       "source": "proson.gr"
     },
     {
@@ -33,6 +44,17 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96827_asep-8k/2026-1111-monimes-proslipseis-amea-apo-simera-oi-aitiseis",
+      "source": "proson.gr"
+    },
+    {
+      "id": "97139",
+      "title": "ΑΣΕΠ 2ΓΒ/2026 - 4.747 μόνιμες προσλήψεις: Αντίστροφη μέτρηση για τα οριστικά αποτελέσματα",
+      "description": "Ταοριστικά αποτελέσματατης προκήρυξης 2ΓΒ/2026 του ΑΣΕΠ, που αφορά στην πλήρωση 4.747 θέσεων μόνιμου προσωπικούκαι προσωπικού ιδιωτικού δικαίου αορίστου χρόνου κατηγορίαςΠανεπιστημιακής Εκπαίδευσης, αναμένεται να δημοσιευθούνέως τα τέλη Ιανουαρίου 20",
+      "published_date": "2026-12-29",
+      "published_time": "12:47",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97139_asep-2gb/2026-4747-monimes-proslipseis-antistrofi-metrisi-gia-ta-oristika",
       "source": "proson.gr"
     },
     {
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96695_asep-8k/2026-monimes-proslipseis-sto-ypoyrgeio-politismoy",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96741",
-      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στον Δήμο Αθηναίων – Οι ειδικότητες",
-      "description": "Μόνιμες θέσεις εργασίας στον Δήμο Αθηναίων περιλαμβάνει ηπροκήρυξη ΑΣΕΠ 8Κ/2026, η οποία προβλέπει συνολικά1.111 προσλήψειςσε φορείς του Δημοσίου. Οι θέσεις απευθύνονται αποκλειστικά σε υποψηφίους με ποσοστό αναπηρίας τουλάχιστον 50%.",
-      "published_date": "2026-12-18",
-      "published_time": "10:21",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96741_asep-8k/2026-monimes-proslipseis-ston-dimo-athinaion-oi-eidikotites",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96712",
-      "title": "ΣΤΑΣΥ: Άνοιξαν 80 θέσεις εργασίας σε μετρό, ΗΣΑΠ και τραμ",
-      "description": "Η Σταθερές Συγκοινωνίες Μον. Α.Ε (ΣΤΑ.ΣΥ. Α.Ε.), εταιρεία που διαχειρίζεται τα μέσα σταθερής τροχιάς στην Αττική (μετρό, ΗΣΑΠ και τραμ), δημοσίευσε δύο νέες προκηρύξεις για την πρόσληψη συνολικά80 ατόμων, προκειμένου να καλύψει πρόσκαιρες και παροδικ",
-      "published_date": "2026-12-17",
-      "published_time": "12:57",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96712_stasy-anoixan-80-theseis-ergasias-se-metro-isap-kai-tram",
       "source": "proson.gr"
     }
   ]
