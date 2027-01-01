@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-31T16:53:04",
+  "last_updated": "2027-01-01T16:59:24",
   "total": 22,
   "articles": [
+    {
+      "id": "97180",
+      "title": "Αποτελέσματα ΑΣΕΠ: Έρχονται 9.375 μόνιμες προσλήψεις στο Δημόσιο",
+      "description": "ΤοΑΣΕΠσυνεχίζει τηνεπεξεργασία σειράς προκηρύξεωνπου αφορούνχιλιάδες μόνιμες θέσεις εργασίας στο Δημόσιο. Παράλληλα, το επόμενο διάστημα αναμένεται να ανακοινώσειπροσωρινά και οριστικά αποτελέσματα, καθώς και να προχωρήσει σεαναπληρώσειςυποψηφίων και",
+      "published_date": "2027-01-01",
+      "published_time": "05:30",
+      "deadline_start": null,
+      "deadline_end": null,
+      "url": "https://www.proson.gr/ergasia/asep/97180_apotelesmata-asep-erhontai-9375-monimes-proslipseis-sto-dimosio",
+      "source": "proson.gr"
+    },
+    {
+      "id": "96887",
+      "title": "ΑΣΕΠ 4ΓΒ/2026: Αντίστροφή μέτρηση για μόνιμες θέσεις στο Δημόσιο",
+      "description": "Λήγει τηνΤρίτη, 5 Ιανουαρίου 2027και ώρα 14:00 η προθεσμία υποβολής των ηλεκτρονικών αιτήσεων συμμετοχής και δικαιολογητικών στηνπροκήρυξη 4ΓΒ/2026 του ΑΣΕΠ.",
+      "published_date": "2027-01-01",
+      "published_time": "04:30",
+      "deadline_start": null,
+      "deadline_end": "2025-05-15",
+      "url": "https://www.proson.gr/ergasia/asep/96887_asep-4gb/2026-antistrofi-metrisi-gia-monimes-theseis-sto-dimosio",
+      "source": "proson.gr"
+    },
     {
       "id": "97178",
       "title": "ΑΣΕΠ: Προ των πυλών 4.430 μόνιμες προσλήψεις στο Δημόσιο και με απολυτήριο γυμνασίου",
@@ -220,28 +242,6 @@
       "deadline_start": null,
       "deadline_end": null,
       "url": "https://www.proson.gr/ergasia/asep/96846_epilahontes-asep-8k/2024-bgikan-ta-prosorina-apotelesmata-gia-879-monimes",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96821",
-      "title": "ΑΣΕΠ: Οι 16 εξαιρέσεις από το «πάγωμα» προσλήψεων λόγω εκλογών",
-      "description": "Οι προκηρύξεις του ΑΣΕΠ, οι γραπτοί διαγωνισμοί, η έκδοση προσωρινών και οριστικών αποτελεσμάτων, αλλά και συγκεκριμένες προσλήψεις στο Δημόσιο μπορούν να συνεχίζονται κανονικά κατά τηνπροεκλογική περίοδο, παρά τον γενικό κανόνα αναστολής των προσλήψ",
-      "published_date": "2026-12-21",
-      "published_time": "10:39",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96821_asep-oi-16-exaireseis-apo-pagoma-proslipseon-logo-eklogon",
-      "source": "proson.gr"
-    },
-    {
-      "id": "96695",
-      "title": "ΑΣΕΠ 8Κ/2026: Μόνιμες προσλήψεις στο Υπουργείο Πολιτισμού",
-      "description": "Μόνιμες προσλήψεις απόφοιτων ΑΕΙ, ΤΕΙ και λυκείου στοΥπουργείο Πολιτισμούπροβλέπει, μεταξύ άλλων, ηπροκήρυξη 8Κ/2026 του ΑΣΕΠπου δημοσιεύθηκε στην Εφημερίδα της Κυβερνήσεως (Δείτε αναλυτικά τους 97 φορείς εδώ).",
-      "published_date": "2026-12-19",
-      "published_time": "04:30",
-      "deadline_start": null,
-      "deadline_end": null,
-      "url": "https://www.proson.gr/ergasia/asep/96695_asep-8k/2026-monimes-proslipseis-sto-ypoyrgeio-politismoy",
       "source": "proson.gr"
     }
   ]
